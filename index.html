@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Glosario de Símbolos — Guitarra (TAB + Partitura)</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <div class="brand">
+        <img class="brand__logo" src="./assets/logo.png" alt="Logo" />
+        <div class="brand__text">
+          <div class="brand__title">Glosario de Símbolos — Guitarra</div>
+          <div class="brand__sub">TAB + Partitura · Referencia rápida</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <input id="q" class="input" type="search" placeholder="Buscar: bend, slide, ligado, staccato..." />
+        <select id="type" class="input">
+          <option value="all">Todos</option>
+          <option value="tab">Solo TAB</option>
+          <option value="notation">Solo Partitura</option>
+          <option value="both">Aparece en ambos</option>
+        </select>
+        <select id="cat" class="input">
+          <option value="all">Todas las categorías</option>
+        </select>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro card">
+      <h1>¿Qué estás viendo?</h1>
+      <p>
+        Un listado de símbolos comunes (y unos no tan comunes) en <b>tablatura</b> y <b>partitura</b> para guitarra.
+        Cada entrada trae: significado, cómo se ejecuta y ejemplos rápidos.
+      </p>
+      <div class="pills" id="stats"></div>
+    </section>
+
+    <section class="grid" id="grid"></section>
+
+    <footer class="footer">
+      Hecho para que no sufras buscando qué significa “PM—” o un trino maldito. 🎶
+    </footer>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
